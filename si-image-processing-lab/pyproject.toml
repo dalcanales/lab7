@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "si-image-processing-lab"
+version = "0.1.0"
+description = "Laboratorio de procesamiento de imágenes con Kedro"
+authors = ["Dalia Canales"]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<4.0"
+pillow = "^12.2.0"
+kedro = "^1.4.0"
+kedro-datasets = "^9.3.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^9.0.3"
+ruff = "^0.15.14"
+pytest-cov = "^7.1.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.kedro]
+package_name = "si_image_processing"
+project_name = "si-image-processing-lab"
+kedro_init_version = "1.4.0"
+source_dir = "src"
+[tool.kedro_telemetry]
+project_id = "a92abc1bb96842fc96a0d11d34da13ad"
